@@ -8,7 +8,7 @@ The project demonstrates fundamentals of **vanilla JavaScript**, semantic markup
 ## **LIVE DEMO**
 
 **Play the game here:**
-👉 [https://iirk1.github.io/js_2048_game/](https://iirk1.github.io/js_2048_game/)
+👉 [https://iirk1.github.io/Game-2048/](https://iirk1.github.io/Game-2048/)
 
 ---
 
