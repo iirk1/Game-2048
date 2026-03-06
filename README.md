@@ -26,7 +26,7 @@ The project demonstrates fundamentals of **vanilla JavaScript**, semantic markup
 ### **Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/2048-game.git
+git clone https://github.com/iirk1/Game-2048.git
 cd 2048-game
 ```
 
